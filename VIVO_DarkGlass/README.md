@@ -14,3 +14,6 @@
 
 ## Sample_3D_v3_slow
 Tempo diperlambat 1.6x (13s -> 20.8s) supaya teks/pesan terbaca; semua hold dan transisi ikut melambat, SFX disesuaikan.
+
+## Sample_3D_v4_clear
+Blur baru muncul setelah elemen tampil jelas (hold tajam 100%), blur DOF mulai hanya saat kamera berangkat; blur bar chart dan pill sekunder ditunda.
