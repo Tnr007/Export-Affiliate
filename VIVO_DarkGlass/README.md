@@ -11,3 +11,6 @@
 - 60fps, lensa 50mm (perspective 1200px), motion blur shutter 180° (5 sub-frame) pada tiap flight.
 - Transisi dipendekkan jadi whip ~0.28s dengan ease-out kuat (sebelumnya ~0.5s kosong), stage lebih berdekatan, DOF blur maks 10px.
 - Move per beat: 01 Pitch Swoop + 02 Dolly Push-In (chart) → 04 Orbital (flight 1) → 03 Reveal Pullback + 05 Rack-Focus Tilt (pill) → 06 Vertical Whip (flight 2) → 08 Impact Punch-Back (data aman) → 09 Parallax + 07 Defocus Morph (rules→CTA) → 10 Micro-Float Outro. SFX whoosh dialign ke puncak kecepatan kamera.
+
+## Sample_3D_v3_slow
+Tempo diperlambat 1.6x (13s -> 20.8s) supaya teks/pesan terbaca; semua hold dan transisi ikut melambat, SFX disesuaikan.
