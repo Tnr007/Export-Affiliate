@@ -10,3 +10,6 @@ Maskot didesain ulang (gradien, kilap, pipi, mulut berubah ekspresi, tangan mela
 
 ## Sample_v3
 Opening light-slash diganti: komet cahaya bertrail meruncing yang menyusut jadi titik, flash, ring bloom, dan anamorphic streak saat ikon menyala.
+
+## Sample_v4
+Akhir video: produk W-2421M dibuat besar (tinggi 700px, resolusi asli) dan wordmark "vivo" dikecilkan (230px) supaya produk jadi fokus utama.
