@@ -7,3 +7,6 @@ Skill: cosmic-ui-mascot-motion. 9:16, 1080x1920, 60fps, 10 dtk, SFX only. Motion
 
 ## Sample_v2
 Maskot didesain ulang (gradien, kilap, pipi, mulut berubah ekspresi, tangan melambai, kaki, mata mengikuti aksi, squash-stretch lebih kuat). Prompt bar: zoom lebih longgar supaya teks terbaca utuh, layout bar dirapikan, glow biru.
+
+## Sample_v3
+Opening light-slash diganti: komet cahaya bertrail meruncing yang menyusut jadi titik, flash, ring bloom, dan anamorphic streak saat ikon menyala.
