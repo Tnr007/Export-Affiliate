@@ -1,0 +1,3 @@
+# Fingerspot.io R-W202BNC — 27 Video Modular Batch (9 Visual Styles × 60fps)
+27 video unik (`R202_01_H1_S1_C1.mp4` – `R202_27_H3_S2_C2.mp4`), 9:16 (`1080×1920`), `60fps`, ±11,5s, **SFX-only tanpa VO & tanpa BGM**, Seam A (`Cobalt-Cyan Optical Surge`), Seam B (`Diagonal Cobalt Ribbon Wipe`), dan Outro Exit bersih (`C1` Scan-Frame Close, `C2` Diagonal Ribbon Wipe, `C3` Iris Collapse) + 6f audio fade-out.
+Spek resmi: Sidik Jari Optical < 1 dtk, RFID 125 kHz, PIN 22 digit, layar 2,4" TFT, 6.000 user / 12.000 jari / 6.000 kartu / 200.000 data, Baterai Cadangan Internal, WiFi/LAN/USB/Flashdisk, SSQ & SSR, T9, Schedule Bell, Desktop Gratis & Cloud, API HRIS, Garansi 12 bulan.

@@ -1,0 +1,3 @@
+# Fingerspot.io R-W230N — 27 Video Modular Batch (9 Visual Styles × 60fps)
+27 video unik (`R230_01_H1_S1_C1.mp4` – `R230_27_H3_S2_C2.mp4`), 9:16 (`1080×1920`), `60fps`, ±11,5s, **SFX-only tanpa VO & tanpa BGM**, Seam A (`Cobalt-Cyan Optical Surge`), Seam B (`Diagonal Cobalt Ribbon Wipe`), dan Outro Exit bersih (`C1` Scan-Frame Close, `C2` Diagonal Ribbon Wipe, `C3` Iris Collapse) + 6f audio fade-out.
+Spek resmi: Sidik Jari Optical < 1 dtk, PIN 22 digit, layar 2,4" TFT, 1.000 user / 2.000 jari / 100.000 data, Mode Offline (Desktop) & Online (Cloud auto-sync, pantau HP), Multi/Auto/Fixed/Fleksibel Shift, WiFi/LAN/USB/Flashdisk, SSQ, T9, Schedule Bell, API HRIS, Garansi 12 bulan.

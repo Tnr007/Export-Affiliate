@@ -1,0 +1,3 @@
+# Fingerspot Revo WFV-208BNC — 27 Video Modular Batch (9 Visual Styles × 60fps)
+27 video unik (`WFV208_01_H1_S1_C1.mp4` – `WFV208_27_H3_S2_C2.mp4`), 9:16 (`1080×1920`), `60fps`, ±11,5s, **SFX-only tanpa VO & tanpa BGM**, Seam A (`Cobalt-Cyan Optical Surge`), Seam B (`Diagonal Cobalt Ribbon Wipe`), dan Outro Exit bersih (`C1` Scan-Frame Close, `C2` Diagonal Ribbon Wipe, `C3` Iris Collapse) + 6f audio fade-out.
+Spek resmi: 5 Metode (Vena Telapak 1.000, Wajah Dual IR 1.000, Sidik Jari 10.000, RFID 125 kHz 2.000, PIN 22 digit), 2.000 user & 200.000 data, layar 2,8" TFT, Baterai Cadangan Internal, WiFi/LAN/USB/Flashdisk, SSQ/SSR/T9/Schedule Bell, dukungan Akses Pintu & Alarm, Desktop Gratis & Cloud, API HRIS, Garansi 12 bulan.
