@@ -1,8 +1,7 @@
-# Affiliate Rangga - sample 2 kombinasi (REVO WFV-208BNC+)
+# Affiliate Rangga - 2 Hook x 2 Scene x 2 CTA (8 video, REVO WFV-208BNC+)
 
-| File | Susunan | Durasi |
-|---|---|---|
-| Rangga_A_H1_S1_C1.mp4 | H1 + S1 (Palm Vein, Wajah, Sidik Jari) + C1 | 19.3 dtk |
-| Rangga_B_H2_S2_C2.mp4 | H2 + S2 (VO + motion graphic Liquid Glass, aset REVO) + C2 | 18.15 dtk |
+Nama file = Rangga_H{hook}_S{scene}_C{cta}.mp4
 
-Subtitle H1/H2/S1/S2 mengikuti SRT release v5. C1/C2 belum ada SRT, jadi belum bersubtitle.
+- H & C: talking head, subtitle sesuai SRT (C1/C2 belum ada SRT -> belum bersubtitle)
+- S1: footage Palm Vein + Wajah + Sidik Jari + HUD, VO S1.MP3, subtitle S1.srt
+- S2: VO S2.MP3 + motion graphic Liquid Glass (Fingerspot overlay) memakai aset REVO WFV-208BNC+, subtitle S2.srt
